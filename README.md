@@ -8,7 +8,7 @@ Una sola página hecha a mano (HTML, CSS, SVG y Canvas, sin dependencias) que se
 
 ## Editar
 
-- Contenido de cada etapa: `<template id="st-0">` a `<template id="st-8">` en `index.html`.
+- Contenido de cada etapa: `<template id="st-0">` a `<template id="st-10">` en `index.html`.
 - Recorrido, ramas y herramientas del mapa: `STAGES`, `BR` y `SEGS` en el script.
 - Casos de estudio y artículos del blog: plantillas `caso-*` y `post-*`.
 
